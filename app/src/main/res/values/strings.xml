@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MLBB Rank Tracker</string>
+    <string name="widget_description">Minimalist Mobile Legends rank and stats widget</string>
+</resources>
